@@ -1,0 +1,157 @@
+[
+    {
+        "trackingNumber": "CAN3568795",
+        "status": "Out for Delivery",
+        "badgeClass": "status-out-delivery",
+        "service": "Road Freight",
+        "origin": "Canada, CAN",
+        "destination": "Washington DC",
+        "eta": "Apr 23, 2026 - 1:06 Pm",
+        "lastUpdate": "currently on its way to Washington DC",
+        "lastLocation": "Texas",
+        "pieces": "20",
+        "weight": "50kg",
+        "reference": "Mme Johnson",
+        "timeline": [
+            {
+                "label": "Booking confirmed",
+                "date": "Apr 23, 2026 - 1:06 Pm",
+                "complete": true
+            },
+            {
+                "label": "Pick up confirmed",
+                "date": "Apr 25, 2026 - 1:06 Pm",
+                "complete": true
+            },
+            {
+                "label": "Delivery confirmed",
+                "date": "pending",
+                "complete": false
+            }
+        ],
+        "documents": []
+    },
+    {
+        "trackingNumber": "NYC230145",
+        "status": "In Transit",
+        "badgeClass": "status-in-transit",
+        "service": "Road Freight",
+        "origin": "New York, NY",
+        "destination": "Philadelphia, PA",
+        "eta": "Apr 25, 2026 - 3:30 PM",
+        "lastUpdate": "Departed Newark cross-dock and is moving toward final-mile handoff.",
+        "lastLocation": "Newark, NJ",
+        "pieces": "4 pallets",
+        "weight": "1,240 lbs",
+        "reference": "PO-48392",
+        "timeline": [
+            {
+                "label": "Booking Confirmed",
+                "date": "Apr 22, 2026 - 08:10 AM",
+                "complete": true
+            },
+            {
+                "label": "Picked Up",
+                "date": "Apr 22, 2026 - 02:45 PM",
+                "complete": true
+            },
+            {
+                "label": "In Transit",
+                "date": "Apr 23, 2026 - 11:20 AM",
+                "complete": true
+            },
+            {
+                "label": "Out for Delivery",
+                "date": "Scheduled next",
+                "complete": false
+            },
+            {
+                "label": "Delivered",
+                "date": "Pending",
+                "complete": false
+            }
+        ]
+    },
+    {
+        "trackingNumber": "ATL908221",
+        "status": "Out for Delivery",
+        "badgeClass": "status-out-delivery",
+        "service": "Express Logistics",
+        "origin": "Atlanta, GA",
+        "destination": "New York, NY",
+        "eta": "Apr 23, 2026 - 6:00 PM",
+        "lastUpdate": "Driver assigned and final delivery stop sequence is underway.",
+        "lastLocation": "Queens, NY",
+        "pieces": "12 cartons",
+        "weight": "310 lbs",
+        "reference": "SO-19027",
+        "timeline": [
+            {
+                "label": "Booking Confirmed",
+                "date": "Apr 21, 2026 - 09:35 AM",
+                "complete": true
+            },
+            {
+                "label": "Picked Up",
+                "date": "Apr 21, 2026 - 12:05 PM",
+                "complete": true
+            },
+            {
+                "label": "Arrived At Hub",
+                "date": "Apr 22, 2026 - 10:40 PM",
+                "complete": true
+            },
+            {
+                "label": "Out for Delivery",
+                "date": "Apr 23, 2026 - 08:15 AM",
+                "complete": true
+            },
+            {
+                "label": "Delivered",
+                "date": "Pending recipient signature",
+                "complete": false
+            }
+        ]
+    },
+    {
+        "trackingNumber": "SEA550784",
+        "status": "Delivered",
+        "badgeClass": "status-delivered",
+        "service": "Ocean Freight",
+        "origin": "Seattle, WA",
+        "destination": "Brooklyn, NY",
+        "eta": "Delivered Apr 22, 2026 - 1:12 PM",
+        "lastUpdate": "Shipment delivered and signed by receiving dock supervisor.",
+        "lastLocation": "Brooklyn, NY",
+        "pieces": "1 container",
+        "weight": "18,600 lbs",
+        "reference": "CNTR-550784",
+        "timeline": [
+            {
+                "label": "Booking Confirmed",
+                "date": "Apr 09, 2026 - 07:25 AM",
+                "complete": true
+            },
+            {
+                "label": "Port Released",
+                "date": "Apr 15, 2026 - 04:10 PM",
+                "complete": true
+            },
+            {
+                "label": "Rail Transfer Complete",
+                "date": "Apr 19, 2026 - 03:30 PM",
+                "complete": true
+            },
+            {
+                "label": "Out for Delivery",
+                "date": "Apr 22, 2026 - 07:40 AM",
+                "complete": true
+            },
+            {
+                "label": "Delivered",
+                "date": "Apr 22, 2026 - 01:12 PM",
+                "complete": true
+            }
+        ]
+    }
+]

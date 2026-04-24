@@ -1,0 +1,24 @@
+Temporary Public Link Setup
+
+This uses Cloudflare Tunnel to expose your local PHP site.
+
+1. Make sure your local site is running:
+   - Double-click start-php-server.bat
+
+2. Download cloudflared:
+   - https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe
+
+3. Save it here:
+   - C:\Users\Joseph\Documents\Codex\cloudflared.exe
+
+4. Start the tunnel:
+   - Double-click start-tunnel.bat
+
+5. Copy the public URL shown in the window.
+
+Notes
+- Keep both windows open:
+  - the PHP server window
+  - the tunnel window
+- When you close either one, the public link stops working.
+- This is a temporary sharing link, not permanent hosting.

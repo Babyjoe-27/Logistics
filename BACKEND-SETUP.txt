@@ -1,0 +1,15 @@
+Empire Freight Logistics Local Setup
+
+For local use with XAMPP PHP:
+
+1. Open this folder:
+   C:\Users\Joseph\OneDrive\Desktop\All wed\logistica-1.0.0
+2. Start:
+   start-php-server.bat
+3. Open:
+   http://localhost:8000/index.html
+4. Admin:
+   http://localhost:8000/admin.html
+
+Production hosting instructions are in:
+DEPLOYMENT.md
