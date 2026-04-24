@@ -475,6 +475,11 @@
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
     <script src="js/data.js"></script>
     <script src="js/main.js"></script>
+
+    <script type="module">
+  const apiUrl = import.meta.env.VITE_API_URL;
+  console.log(apiUrl); // "https://my-api.com"
+</script>
 </body>
 
 </html>
